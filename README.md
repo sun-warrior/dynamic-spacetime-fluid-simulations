@@ -1,6 +1,10 @@
-<img width="1011" height="92" alt="image" src="https://github.com/user-attachments/assets/c86fc158-483a-4597-b92b-0aa59b6ac429" /># Dynamic Spacetime Fluid Cosmology (DSF Framework)
+
+# Dynamic Spacetime Fluid Cosmology (DSF Framework)
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Manuscript DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21739903.svg)](https://doi.org/10.5281/zenodo.21739903)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21851863.svg)](https://doi.org/10.5281/zenodo.21851863)
+[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-blueviolet?logo=github)](https://github.com/sun-warrior/dynamic-spacetime-fluid-simulations/discussions)
 
 This repository contains the computational implementations accompanying the formal preprint treatise: **"Dynamic Spacetime Fluid Cosmolgy"**. 
 
@@ -67,10 +71,14 @@ npm run start
 \`\`\`
 Access the local environment interface via your browser at `http://localhost:3000` (or the port specified by your client configuration).
 
+
+## Community & Peer Discussion
+For theoretical critique, questions about running the Python simulations, data comparisons, or independent verifications, please join the **[Dynamic Spacetime Fluid (DSF) Cosmology Discussions](https://github.com/sun-warrior/dynamic-spacetime-fluid-simulations/discussions)**.
+
 ---
 
 ## Citation & License
 
 * **License:** This computational suite is released under the **Apache License 2.0**. See the `LICENSE` file for details.
-* **Software DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21851864.svg)](https://doi.org/10.5281/zenodo.21851864)
-* **Preprint Manuscript:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21868423.svg)](https://doi.org/10.5281/zenodo.21868423)
+* **Software DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21851863.svg)](https://doi.org/10.5281/zenodo.21851863)
+* **Preprint Manuscript:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21739903.svg)](https://doi.org/10.5281/zenodo.21739903)
