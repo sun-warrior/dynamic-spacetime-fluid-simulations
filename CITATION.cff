@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "Dynamic Spacetime Fluid (DSF) Cosmology Simulation Suite"
+message: "If you use this software or its visualizations in your work, please cite both the software archive and the accompanying preprint below."
+type: software
+authors:
+  - family-names: "Khakhrodiya"
+    given-names: "Rohit Vasant"
+    orcid: "https://orcid.org/0009-0009-9597-8450"
+    affiliation: "Independent Researcher"
+doi: "10.5281/zenodo.21851864"
+version: "3.0"
+date-released: "2026-08-15"
+license: "Apache-2.0"
+repository-code: "https://github.com/sun-warrior/dynamic-spacetime-fluid-simulations"
+url: "https://sun-warrior.github.io/dynamic-spacetime-fluid-simulations/3d-volumetric-model/"
+abstract: >-
+  Open-source computational physics suite and interactive 3D WebGL volumetric
+  fluid simulator for Dynamic Spacetime Fluid (DSF) Cosmology, including SPARC
+  galactic rotation benchmarking and comparative General Relativity surface
+  simulations.
+keywords:
+  - "Cosmology"
+  - "Theoretical Physics"
+  - "Emergent Gravity"
+  - "Analogue Gravity"
+  - "Computational Astrophysics"
+  - "Dynamic Spacetime Fluid"
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "Dynamic Spacetime Fluid Cosmology"
+  authors:
+    - family-names: "Khakhrodiya"
+      given-names: "Rohit Vasant"
+      orcid: "https://orcid.org/0009-0009-9597-8450"
+      affiliation: "Independent Researcher"
+  version: "3.0"
+  year: 2026
+  date-published: "2026-08-15"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.21954009"
+  url: "https://doi.org/10.5281/zenodo.21739903"
+  license: "CC-BY-4.0"
