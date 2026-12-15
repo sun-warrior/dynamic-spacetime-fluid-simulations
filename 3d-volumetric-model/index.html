@@ -6,7 +6,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dynamic Spacetime Fluid - 3D Simulation (v18.0 - Parameter-Free)</title>
+    <title>Dynamic Spacetime Fluid - 3D Simulation (v18.0 - Parameter-Free) | Rohit Vasant Khakhrodiya</title>
+    <meta name="author" content="Rohit Vasant Khakhrodiya">
+    <meta name="description" content="Interactive 3D WebGL volumetric fluid simulator for Dynamic Spacetime Fluid (DSF) Cosmology by Independent Researcher Rohit Vasant Khakhrodiya.">
+    <link rel="canonical" href="https://sun-warrior.github.io/dynamic-spacetime-fluid-simulations/3d-volumetric-model/">
+    <meta property="og:title" content="Dynamic Spacetime Fluid (DSF) Cosmology — 3D Volumetric Simulator">
+    <meta property="og:description" content="Parameter-free 3D WebGL fluid-gravity simulation by Rohit Vasant Khakhrodiya (Independent Researcher).">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sun-warrior.github.io/dynamic-spacetime-fluid-simulations/3d-volumetric-model/">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://orcid.org/0009-0009-9597-8450",
+          "name": "Rohit Vasant Khakhrodiya",
+          "jobTitle": "Independent Researcher & AI Engineer",
+          "url": "https://github.com/sun-warrior",
+          "sameAs": [
+            "https://orcid.org/0009-0009-9597-8450",
+            "https://github.com/sun-warrior"
+          ],
+          "knowsAbout": [
+            "Dynamic Spacetime Fluid Cosmology",
+            "Theoretical Physics",
+            "Cosmology",
+            "Emergent Gravity",
+            "Analogue Gravity",
+            "Computational Astrophysics"
+          ]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://doi.org/10.5281/zenodo.21739903",
+          "name": "Dynamic Spacetime Fluid Cosmology",
+          "url": "https://doi.org/10.5281/zenodo.21739903",
+          "author": {
+            "@id": "https://orcid.org/0009-0009-9597-8450"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Zenodo"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "@id": "https://doi.org/10.5281/zenodo.21851863",
+          "name": "Dynamic Spacetime Fluid Cosmology Simulation Suite",
+          "codeRepository": "https://github.com/sun-warrior/dynamic-spacetime-fluid-simulations",
+          "url": "https://doi.org/10.5281/zenodo.21851863",
+          "author": {
+            "@id": "https://orcid.org/0009-0009-9597-8450"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Dynamic Spacetime Fluid (DSF) 3D Volumetric Simulator",
+          "url": "https://sun-warrior.github.io/dynamic-spacetime-fluid-simulations/3d-volumetric-model/",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "All",
+          "author": {
+            "@id": "https://orcid.org/0009-0009-9597-8450"
+          },
+          "isBasedOn": {
+            "@id": "https://doi.org/10.5281/zenodo.21739903"
+          }
+        }
+      ]
+    }
+    </script>
     <style>
         body {
             margin: 0;
@@ -61,6 +130,17 @@
             font-size: 0.9rem;
             pointer-events: none;
         }
+        .author-credit {
+            margin-top: 12px;
+            padding-top: 10px;
+            border-top: 1px solid #333;
+            font-size: 0.72rem;
+            color: #999;
+            line-height: 1.5;
+        }
+        .author-credit strong { color: #ddd; }
+        .author-credit a { color: #00ffff; text-decoration: none; }
+        .author-credit a:hover { text-decoration: underline; }
     </style>
     <!-- Import Three.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -103,6 +183,13 @@
             μ_core = μ_0 * exp(-0.644 * χ_basin⁴)<br>
             R_½ = Dynamic Half-Mass Radius<br>
             E(r) = Spatial Expansion Scalar
+        </div>
+
+        <div class="author-credit">
+            <strong>Rohit Vasant Khakhrodiya</strong> — Independent Researcher<br>
+            <a href="https://orcid.org/0009-0009-9597-8450" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+            <a href="https://doi.org/10.5281/zenodo.21739903" target="_blank" rel="noopener noreferrer">Preprint (Zenodo)</a> ·
+            <a href="https://github.com/sun-warrior/dynamic-spacetime-fluid-simulations" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
     </div>
 
